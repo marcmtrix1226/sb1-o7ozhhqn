@@ -1,0 +1,7 @@
+# Netlify redirects file
+# This ensures React Router works properly on Netlify
+
+/*    /index.html   200
+
+# Optional: Redirect old URLs or handle form submissions
+# /old-contact /contact 301
